@@ -1,5 +1,5 @@
 # HTML-coding-website
-i made a html coding website for beginners, intermediate coders and pros.
+I made a html coding website for beginners, called "Line by Line", intermediate coders and pros.
 Download the Index.html to play it, I cant afford a domain yet.
 ^
 ^
